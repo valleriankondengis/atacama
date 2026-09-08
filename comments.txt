@@ -1,0 +1,144 @@
+d:\Code\Projects\SvelteKit\atacama\src\app.d.ts:1 // Global SvelteKit Application Types.
+d:\Code\Projects\SvelteKit\atacama\src\app.d.ts:4 // Define custom application error structures here
+d:\Code\Projects\SvelteKit\atacama\src\app.d.ts:5 // interface Error {}
+d:\Code\Projects\SvelteKit\atacama\src\app.d.ts:6 // Define application-wide local variables here
+d:\Code\Projects\SvelteKit\atacama\src\app.d.ts:7 // interface Locals {}
+d:\Code\Projects\SvelteKit\atacama\src\app.d.ts:8 // Define page-specific data structures here
+d:\Code\Projects\SvelteKit\atacama\src\app.d.ts:9 // interface PageData {}
+d:\Code\Projects\SvelteKit\atacama\src\app.d.ts:10 // Define page state metadata here
+d:\Code\Projects\SvelteKit\atacama\src\app.d.ts:11 // interface PageState {}
+d:\Code\Projects\SvelteKit\atacama\src\app.d.ts:12 // Define platform-specific integrations here
+d:\Code\Projects\SvelteKit\atacama\src\app.d.ts:13 // interface Platform {}
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\events.ts:1 // Event Emitter implementation for cross-plugin and system communication.
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\events.ts:3 // Internal registry for event subscribers
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\events.ts:6 // Subscribes a callback to a specific system or custom event
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\events.ts:14 // Unsubscribes a previously registered callback from an event
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\events.ts:22 // Dispatches a custom event with optional payload to all listening plugins
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\index.ts:9 // Global API Initialization for the Atacama Plugin Architecture
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\index.ts:12 // Expose all secure API modules directly to the browser window context
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\index.ts:22 // Initialize OS-level deep link listener for protocol handling (e.g., atacama://)
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\services.ts:3 // Exposes direct bindings to the internal Aria2 daemon for managing downloads.
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\services.ts:5 // Sends a URL to the Aria2 engine and returns the assigned task GID
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\services.ts:16 // Pauses an active task by its GID
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\services.ts:19 // Resumes a paused task by its GID
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\services.ts:22 // Force-removes a task and manages zero-footprint metadata persistence
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\state.ts:3 // Provides safe, read-only getters to access Atacama's global application state.
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\system.ts:4 // System API providing access to hardware info, filesystem operations, and process spawning.
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\system.ts:6 // Hardware & OS Info
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\system.ts:15 // File & Directory Management
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\system.ts:21 // Normalize to forward slashes for cross-platform consistency
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\system.ts:51 // Binary Execution & Background Servers
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\system.ts:112 // Plugin Configuration & I/O
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\system.ts:159 // Prevent multiple Rust threads during SvelteKit HMR
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\system.ts:177 // Task Management & Orchestration
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\system.ts:193 // Fallback: check finishedTasks if RPC fails
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\system.ts:220 // Check if already exists to prevent duplicate UI rendering
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\theme.ts:1 // Exposes utilities to dynamically alter the look and feel of the application context.
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\theme.ts:3 // Dynamically overrides the primary CSS variables using a complete 50-950 palette map.
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\theme.ts:11 // Automatically generates a full 11-shade palette from a single base hex color using CSS color-mix().
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\theme.ts:19 // Intelligent fallback: ensures text remains highly visible on colored components
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\theme.ts:23 // Generate the 50-950 algorithmic scale
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\theme.ts:67 // Low-level utility to manually override specific CSS variables globally.
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\theme.ts:72 // Injects raw CSS payload into the document head safely.
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\types.ts:1 // Defines the strictly typed manifest configuration expected from third-party plugins.
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\types.ts:12 // Extends the global window interface to safely expose the Atacama API context.
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\ui.ts:6 // Allows plugins to inject custom Svelte components, full pages, or intercept URLs.
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\ui.ts:8 // Internal registries for UI injections
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\ui.ts:12 // Injects content into predefined application layout slots (e.g., sidebar_bottom)
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\ui.ts:24 // Icon Utilities
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\ui.ts:39 // Registers a full-page custom dashboard view mapped to /plugin/[id]
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\ui.ts:74 // Registers a global URL interceptor to hijack clipboard or user-pasted URLs
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\ui.ts:89 // Application Dialogs & Modals
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\ui.ts:114 // Cleanup handlers for complex DOM destruction
+d:\Code\Projects\SvelteKit\atacama\src\lib\api\ui.ts:120 // Native Component Instantiation APIs
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\finished\FinishedCard.svelte:33 // Clear task from active UI state
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\finished\FinishedCard.svelte:36 // Purge custom task record from local storage
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\sidebar\AddModal.svelte:22 // Attached Torrent State
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\sidebar\AddModal.svelte:26 // Advanced Options State
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\sidebar\AddModal.svelte:64 // Convert bytes to base64
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\sidebar\AddModal.svelte:214 // Check if any plugin wants to intercept this URL (e.g. YT-DLP)
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\sidebar\AddModal.svelte:229 // Extract infoHash to save original magnet url
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\sidebar\AddModal.svelte:255 // Allow some time for Aria2 to process metadata
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\sidebar\Sidebar.svelte:4 // Retrieve current active route for navigation state binding
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\sidebar\TorrentModal.svelte:32 // Standardize path separators
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\sidebar\TorrentModal.svelte:36 // Enforce trailing slash for prefix validation
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\sidebar\TorrentModal.svelte:45 // Sanitize leading slashes
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\sidebar\TorrentModal.svelte:48 // Implement fallback handling for orphaned metadata files
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\sidebar\TorrentModal.svelte:76 // Construct hierarchical directory tree
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\sidebar\TorrentModal.svelte:78 // Initialize default selection state
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\sidebar\TorrentModal.svelte:83 // We can remove indeterminate action from here since it's now in TorrentTreeNode
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\sidebar\TorrentModal.svelte:162 // Suspend active task prior to modification
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\sidebar\TorrentModal.svelte:173 // Bypass if task is already running
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\sidebar\TorrentTreeNode.svelte:2 // Redefine action locally
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\ui\CustomDropdown.svelte:40 // Elevate parent container z-index during dropdown expansion
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\ui\InfoCard.svelte:13 // Import tabs
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\ui\InfoCard.svelte:59 // Suppress errors for defunct or completed tasks
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\ui\InfoCard.svelte:72 // Compute sector map visualization from task bitfield
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\ui\InfoCard.svelte:103 // Revert to global progress calculation
+d:\Code\Projects\SvelteKit\atacama\src\lib\components\ui\InfoCard.svelte:133 // Normalize file paths for cross-platform compatibility
+d:\Code\Projects\SvelteKit\atacama\src\lib\index.ts:1 // place files you want to import through the `$lib` alias in this folder.
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:39 // Core Aria2 control functions
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:51 // Ignore if task or options are inaccessible
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:104 // Remove cancelled task entry from local storage custom finished tasks
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:112 // Ignore storage exceptions }
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:126 // Stop a task and record its status in the finished tasks list
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:137 // Completely cancel a task and purge all associated metadata and files
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:144 // Retrieve task data from state to access file and BitTorrent metadata
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:148 // Clean up cookies and task history
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:153 // Force remove task from Aria2 to release file handles
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:163 // Determine the appropriate target path for file or directory deletion
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:168 // Handle single-file torrents
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:171 // Handle multi-file torrents
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:175 // Use the root folder name from torrent metadata
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:179 // Fallback to extracting the root folder from the first file path if metadata is missing
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:182 // Strip the base directory to isolate the relative path
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:195 // Execute file or folder deletion via Tauri system command
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:204 // Save Aria2 session state
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:209 // Remove task from application state
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:228 // Retrieve infoHash from task state
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:243 // Clean up metadata dictionary caches in local storage
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:263 // Ignore storage exceptions
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:268 // Execute force removals in parallel since Aria2 lacks a native removeAll method
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:309 // Ignore storage exceptions
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:347 // Global configuration handlers
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:369 // Restart engine to apply static settings
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:397 // Synchronize all task categories from Aria2
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:402 // Define required RPC keys for task synchronization
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:423 // Fetch active, waiting, and stopped tasks in parallel
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:438 // Map raw active and waiting task data to state objects
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:517 // Handle native metadata resolution for tasks with following items
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:530 // Automatically remove completed metadata tasks
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:536 // Process completed tasks for history tracking
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:592 // Broadcast download completion events to plugins
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:638 // Deduplicate finished tasks by ID, prioritizing custom tasks
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\aria2.ts:652 // Sort tasks by newest timestamp first
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\torrent.ts:34 // Inject trackers into bittorrent announceList for InfoCard
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\torrent.ts:96 // Natively handle seeding logic!
+d:\Code\Projects\SvelteKit\atacama\src\lib\services\torrent.ts:101 // For tellStopped processing
+d:\Code\Projects\SvelteKit\atacama\src\routes\+layout.svelte:19 // Initialize global Plugin API subsystem
+d:\Code\Projects\SvelteKit\atacama\src\routes\+layout.svelte:31 // Bootstrap enabled plugins
+d:\Code\Projects\SvelteKit\atacama\src\routes\+layout.svelte:38 // Load plugin script buffer via IPC
+d:\Code\Projects\SvelteKit\atacama\src\routes\+layout.svelte:42 // Evaluate plugin script directly to integrate with the main thread
+d:\Code\Projects\SvelteKit\atacama\src\routes\+layout.ts:1 // Enable Single Page Application (SPA) mode for Tauri compatibility.
+d:\Code\Projects\SvelteKit\atacama\src\routes\+page.svelte:6 // Aggregate active, waiting, and finished tasks for dashboard display
+d:\Code\Projects\SvelteKit\atacama\src\routes\about\+page.svelte:4 // Formatting the app name nicely
+d:\Code\Projects\SvelteKit\atacama\src\routes\plugin\[id]\+page.svelte:21 // Trigger onMount lifecycle hook
+d:\Code\Projects\SvelteKit\atacama\src\routes\plugin\[id]\+page.svelte:32 // Trigger onUnmount lifecycle hook
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:97 // General
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:104 // Connection
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:111 // Torrent
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:122 // Advanced
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:165 // Read full static configuration from disk first
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:186 // Merge live dynamic options
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:188 // Merge options, keeping our defaults if not provided by aria2
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:190 // skip header from live options as aria2 might format it weirdly
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:223 // First read the current configuration to preserve hidden/dynamic settings like dht-file-path and enable-rpc
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:237 // Ensure essential RPC options and defaults are present
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:246 // Merge UI configuration with default settings map
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:251 // If user emptied it and a default exists, revert to default
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:260 // Construct final configuration payload
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:266 // Append multi-line HTTP headers
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:277 // Persist configuration to disk and restart background engine
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:280 // Apply options dynamically via RPC if engine is active
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:285 // Delay UI reload to provide visual save confirmation
+d:\Code\Projects\SvelteKit\atacama\src\routes\settings\+page.svelte:352 // Extract parent directory from absolute file path
